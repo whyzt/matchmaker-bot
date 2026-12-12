@@ -1,8 +1,8 @@
 
-import discord
+import os
 from discord import app_commands
 
-TOKEN = "DEIN_BOT_TOKEN"
+TOKEN = os.getenv(MTU4MTEzMDM2MDQzODI2ODEyMA.GBEDSQ.0kGqwhrDAWz0-v2P6RRBocAb4Ca2MBBk-l5UUA)
 
 intents = discord.Intents.default()
 intents.members = True
