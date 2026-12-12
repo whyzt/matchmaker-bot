@@ -2,7 +2,7 @@
 import os
 from discord import app_commands
 
-TOKEN = os.getenv(MTU4MTEzMDM2MDQzODI2ODEyMA.GBEDSQ.0kGqwhrDAWz0-v2P6RRBocAb4Ca2MBBk-l5UUA)
+TOKEN = os.getenv("DISCORD_TOKEN")
 
 intents = discord.Intents.default()
 intents.members = True
